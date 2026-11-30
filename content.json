@@ -219,6 +219,31 @@
   ],
   "todos": [
     {
+      "task": "MPU 3222 business pitching",
+      "done": false,
+      "due": "16 Dec"
+    },
+    {
+      "task": "MPU 31102 video",
+      "done": false,
+      "due": "6 Dec"
+    },
+    {
+      "task": "MPU 31102 poster",
+      "done": false,
+      "due": "6 Dec"
+    },
+    {
+      "task": "MPU 3222 quiz",
+      "done": false,
+      "due": ""
+    },
+    {
+      "task": "Formative quiz : Medical mycology",
+      "done": false,
+      "due": "6 Dec"
+    },
+    {
       "task": "MPU 3382 Project: Individual submission",
       "done": false,
       "due": "11 Dec"
