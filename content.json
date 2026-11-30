@@ -219,6 +219,11 @@
   ],
   "todos": [
     {
+      "task": "MDP 10804 block evaluation (30 Dec)",
+      "done": false,
+      "due": "3 Jan 2027"
+    },
+    {
       "task": "MPU 3222 business pitching",
       "done": false,
       "due": "16 Dec"
