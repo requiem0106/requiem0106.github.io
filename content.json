@@ -189,6 +189,13 @@
       { "label": "Lecture note antagonists", "url": "Lecture_note_cholinergic_antagonist_compressed.pdf" },
       { "label": "Notes", "url": "Notes_cholinergic.pdf" }
     ]
+  },
+  {
+    "name": "Bacterial classification, identification & laboratory diagnosis",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_bacterial_classification_identification_laboratory_diagnosis.pdf" },
+      { "label": "Practical result", "url": "" }
+    ]
   }
 ],
           "notes": []
