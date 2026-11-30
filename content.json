@@ -219,6 +219,11 @@
   ],
   "todos": [
     {
+      "task": "EOBE B1 & 2 (29)",
+      "done": false,
+      "due": "29 Dec"
+    },
+    {
       "task": "MDP 10804 block evaluation (30 Dec)",
       "done": false,
       "due": "3 Jan 2027"
