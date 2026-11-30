@@ -146,6 +146,12 @@
     "files": [
       { "label": "Lecture note", "url": "Lecture_note_basic_epidemiology_compressed.pdf" }
     ]
+  },
+  {
+    "name": "PBL",
+    "files": [
+      { "label": "Breast cancer", "url": "PBL_breast_cancer.pdf" }
+    ]
   }
 ],
            "notes": []
