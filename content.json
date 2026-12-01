@@ -168,6 +168,12 @@
     ]
   },
   {
+    "name": "Pathogenesis of bacterial infection",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_pathogenesis_of_bacterial_infection_compressed.pdf" }
+    ]
+  },
+  {
     "name": "Virology",
     "files": [
       { "label": "Lecture note", "url": "Leture_note_virology.pdf" }
