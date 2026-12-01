@@ -141,8 +141,8 @@
     "files": [
       { "label": "Lecture note", "url": "Lecture_notes_neoplasia_compressed.pdf" },
       { "label": "Notes", "url": "Neoplasia.pdf" },
-      { "label": "Case scenario question", "url": "Case_scenario_neoplasia_compressed.pdf" },
-      { "label": "Case scenario answer", "url": "Case_scenario_neoplasia_answer.pdf" }
+      { "label": "Case scenario question", "url": "Case_scenario_neoplasia_compressed.pdf", "important": true },
+      { "label": "Case scenario answer", "url": "Case_scenario_neoplasia_answer.pdf", "important": true }
     ]
   },
   {
