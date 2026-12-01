@@ -235,6 +235,20 @@
       { "label": "Lecture note", "url": "Lecture_note_laboratory_diagnosis_of_viral_infection_compressed.pdf" },
       { "label": "Notes", "url": "Notes_laboratory_diagnosis_of_viral_infection_compressed.pdf" }
     ]
+  },
+  {
+    "name": "Antimicrobial",
+    "files": [
+      { "label": "Lecture note I", "url": "" },
+      { "label": "Lecture note II", "url": "" },
+      { "label": "Lecture note III", "url": "" },
+    ]
+  },
+  {
+    "name": "Mechanism of antimicrobial resistance",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
   }
 ],
           "notes": []
@@ -276,7 +290,7 @@
       "due": "6 Dec"
     },
     {
-      "task": "EOBE B1 & 2 (28)",
+      "task": "EOBE B1 & 2 (27)",
       "done": false,
       "due": "29 Dec"
     },
