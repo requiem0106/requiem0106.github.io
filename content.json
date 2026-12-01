@@ -118,7 +118,9 @@
     "files": [
       { "label": "Lecture note", "url": "Carcinogenesis_compressed.pdf"},
       { "label": "Introduction to cancer", "url": "Introduction_to_cancer_compressed.pdf"},
-      { "label": "Neoplasia: Carcinogenesis ", "url": "Neoplasia_carcinogenesis.pdf" }
+      { "label": "Notes", "url": "Neoplasia_carcinogenesis.pdf" },
+      { "label": "Introduction to carcinogenesis", "url": "Introduction_to_carcinogenesis.pdf" },
+      { "label": "Hallmarks of carcinogenesis", "url": "Hallmarks_of_carcinogenesis.pdf" }
     ]
   },
   {
