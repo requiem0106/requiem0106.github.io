@@ -248,7 +248,12 @@
   ],
   "todos": [
     {
-      "task": "EOBE B1 & 2 (29)",
+      "task": "Laboratory Report - Medical Microbiology",
+      "done": false,
+      "due": "6 Dec"
+    },
+    {
+      "task": "EOBE B1 & 2 (28)",
       "done": false,
       "due": "29 Dec"
     },
