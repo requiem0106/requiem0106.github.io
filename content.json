@@ -100,9 +100,17 @@
           "title": "Pathological Processes II & Pharmacology II",
            "folders": [
   {
+    "name": "Healing, repair and regeneration",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_healing_repair_and_regeneration.pdf" },
+      { "label": "Case scenario", "url": "", "important": true },
+    ]
+  },
+  {
     "name": "Chronic inflammation",
     "files": [
-      { "label": "Lecture note", "url": "Chronic_inflammation_lecture_note_compressed.pdf" }
+      { "label": "Lecture note", "url": "Chronic_inflammation_lecture_note_compressed.pdf" },
+      { "label": "Case scenario", "url": "", "important": true },
     ]
   },
   {
@@ -253,6 +261,11 @@
     }
   ],
   "todos": [
+    {
+      "task": "QUIZ: Acute inflammation, chronic inflammation and repair healing.",
+      "done": false,
+      "due": "22 Dec"
+    },
     {
       "task": "Laboratory Report - Medical Microbiology",
       "done": false,
