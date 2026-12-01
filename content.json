@@ -88,7 +88,7 @@
   {
     "name": "Environmental pathology",
     "files": [
-      { "label": "Lecture note", "url": "Environmental_pathology_compressed.pdf"}
+      { "label": "Lecture note", "url": "Environmental_pathology_compressed.pdf"},
       { "label": "Case scenario", "url": "Case_study_environmental_pathology.pdf", "important": true }
     ]
   }
