@@ -162,6 +162,12 @@
           "title": "Medical Microbiology I",
           "folders": [
   {
+    "name": "Bacteriology",
+    "files": [
+      { "label": "Lecture note", "url": "Bacteriology.pdf" }
+    ]
+  },
+  {
     "name": "Medical mycology",
     "files": [
       { "label": "Lecture note", "url": "Medical_mycology_lecture_note.pdf" },
