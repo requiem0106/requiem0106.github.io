@@ -203,9 +203,16 @@
         {
           "label": "Week 5",
           "title": "Medical Microbiology II",
+         "folders": [
+  {
+    "name": "Diagnostic method in viral infections",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_laboratory_diagnosis_of_viral_infection_compressed.pdf" },
+      { "label": "Notes", "url": "Notes_laboratory_diagnosis_of_viral_infection_compressed.pdf" }
+    ]
+  }
+],
           "notes": []
-        },
-        {
           "label": "Week 6",
           "title": "Medical Parasitology & Medical Entomology",
           "notes": []
