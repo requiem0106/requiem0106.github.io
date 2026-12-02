@@ -252,10 +252,10 @@
     "files": [
       { "label": "Lecture note I", "url": "Lecture_note_antimicrobial_I_compressed.pdf" },
       { "label": "Lecture note II", "url": "Lecture_note_antimicrobial_II_compressed.pdf" },
-      { "label": "Lecture note III", "url": "" },
+      { "label": "Lecture note III", "url": "Lecture_note_antimicrobial_III_compressed.pdf" },
       { "label": "Notes I", "url": "Notes_antimicrobial_I.pdf" },
       { "label": "Notes II", "url": "Notes_antimicrobial_II.pdf" },
-      { "label": "Notes III", "url": "" }
+      { "label": "Notes III", "url": "Notes_antimicrobial_III.pdf" }
     ]
   },
   {
