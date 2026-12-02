@@ -240,9 +240,11 @@
     "name": "Antimicrobial",
     "files": [
       { "label": "Lecture note I", "url": "Lecture_note_antimicrobial_I_compressed.pdf" },
-      { "label": "Lecture note II", "url": "" },
+      { "label": "Lecture note II", "url": "Lecture_note_antimicrobial_II_compressed.pdf" },
       { "label": "Lecture note III", "url": "" },
-      { "label": "Notes I", "url": "Notes_antimicrobial_I.pdf" }
+      { "label": "Notes I", "url": "Notes_antimicrobial_I.pdf" },
+      { "label": "Notes II", "url": "Notes_antimicrobial_II.pdf" },
+      { "label": "Notes III", "url": "" }
     ]
   },
   {
