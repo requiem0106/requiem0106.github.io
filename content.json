@@ -157,7 +157,9 @@
   {
     "name": "Basic epidemiology",
     "files": [
-      { "label": "Lecture note", "url": "Lecture_note_basic_epidemiology_compressed.pdf" }
+      { "label": "Lecture note", "url": "Lecture_note_basic_epidemiology_compressed.pdf" },
+      { "label": "Epidemic investigation", "url": "Epidemic_investigation.pdf" },
+      { "label": "Case definitions of infectious diseases", "url": "Case_Definitions_for_Infectious_Diseases_in_Malaysia_4th_Edition_2026.pdf" }
     ]
   },
   {
@@ -174,9 +176,17 @@
           "title": "Medical Microbiology I",
           "folders": [
   {
+    "name": "Microbiology",
+    "files": [
+      { "label": "Revision", "url": "Revision_microbiology.pdf", "important": true },
+      { "label": "Revision questions", "url": "Revision_questions_microbiology.pdf", "important": true }
+    ]
+  },
+  {
     "name": "Bacteriology",
     "files": [
-      { "label": "Lecture note", "url": "Bacteriology.pdf" }
+      { "label": "Lecture note", "url": "Bacteriology.pdf" },
+      { "label": "General bacteriology", "url": "Lecture_note_general_bacteriology.pdf" }
     ]
   },
   {
@@ -219,7 +229,8 @@
     "name": "Bacterial classification, identification & laboratory diagnosis",
     "files": [
       { "label": "Lecture note", "url": "Lecture_note_bacterial_classification_identification_laboratory_diagnosis.pdf" },
-      { "label": "Practical result", "url": "Practical_answer.pdf" }
+      { "label": "Practical result", "url": "Practical_answer.pdf" },
+      { "label": "Practical discussion", "url": "Practical_discussion_laboratory_diagnosis_of_viral_infection.pdf", "important": true }
     ]
   }
 ],
