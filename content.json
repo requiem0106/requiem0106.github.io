@@ -261,7 +261,13 @@
   {
     "name": "Mechanism of antimicrobial resistance",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_mechanism_of_antibiotic_resistance_compressed.pdf" }
+    ]
+  },
+  {
+    "name": "PBL",
+    "files": [
+      { "label": "Measles", "url": "PBL_measles_compressed.pdf" }
     ]
   }
 ],
