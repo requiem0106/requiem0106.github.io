@@ -174,7 +174,7 @@
   {
     "name": "Techniques in biochemistry",
     "files": [
-      { "label": "Lecture note", "url": "Lecture_note_techniques_in_biochemistry_compressed.pdf" }
+      { "label": "Lecture note", "url": "Lecture_note_analytical_techniques_in_biochemistry_compressed.pdf" }
     ]
   },
   {
@@ -200,7 +200,7 @@
   {
     "name": "Hormones and signal transduction",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_hormone_and_signal_transduction_compressed.pdf"}
     ]
   }
 ],   
@@ -213,31 +213,13 @@
   {
     "name": "Blood composition and function",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_blood_composition_and_function_compressed.pdf" }
     ]
   },
   {
     "name": "PBL",
     "files": [
       { "label": "Typhoid fever", "url": "" }
-    ]
-  },
-  {
-    "name": "Enzyme and coenzyme",
-    "files": [
-      { "label": "Lecture note", "url": ""}
-    ]
-  },
-  {
-    "name": "Enzyme and kinetics",
-    "files": [
-      { "label": "Lecture note", "url": ""}
-    ]
-  },
-  {
-    "name": "Hormones and signal transduction",
-    "files": [
-      { "label": "Lecture note", "url": ""}
     ]
   }
 ],   
