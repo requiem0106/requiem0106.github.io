@@ -81,26 +81,43 @@
   {
     "name": "Anatomical position, nomenclature and organization of human body",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_anatomical_position_nomenclature_organization_of_human_body_compressed.pdf" }
     ]
   },
   {
     "name": "Body tissues: Epithelial, skin and connective tissues",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_body_tissues_epithelial_skin_connective_tissues_compressed.pdf" }
     ]
   },
   {
     "name": "Body tissues: Muscular and nerve tissues",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_body_tissues_muscular_nerve_tissues_compressed.pdf"}
     ]
   },
   {
     "name": "Oogenesis, spermatogenesis, fertilisation and implantation",
     "files": [
-      { "label": "Lecture note oogenesis and spermatogenesis", "url": ""},
-      { "label": "Lecture note fertilisation and implantation", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_gametogenesis_to_implantation_compressed.pdf"}
+    ]
+  },
+  {
+    "name": "Formation of germ disc, embryo growth and teratology",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_formation_of_germ_disc_embryo_growth_teratology_compressed.pdf"}
+    ]
+  },
+  {
+    "name": "Placenta, fetal membrane and period",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_placenta_fetal_membrane_fetal_period_compressed.pdf"}
+    ]
+  },
+  {
+    "name": "Introduction to history taking of medicine",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_introduction_to_history_taking_compressed.pdf"}
     ]
   }
 ],   
@@ -131,12 +148,6 @@
   },
   {
     "name": "Physiology of skin",
-    "files": [
-      { "label": "Lecture note", "url": ""}
-    ]
-  },
-  {
-    "name": "History taking of medicine",
     "files": [
       { "label": "Lecture note", "url": ""}
     ]
