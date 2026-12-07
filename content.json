@@ -14,11 +14,17 @@
           "title": "Medical Genetics",
           "folders": [
   {
+    "name": "Molecule of heredity",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_molecule_of_hereditary_compressed.pdf"}
+    ]
+  },
+  {
     "name": "Central dogma of molecular biology",
     "files": [
-      { "label": "Replication", "url": "" },
-      { "label": "Transcription", "url": "" },
-      { "label": "Translation", "url": "" }
+      { "label": "Replication", "url": "Lecture_note_replication_compressed.pdf" },
+      { "label": "Transcription", "url": "Lecture_note_transcription_compressed.pdf" },
+      { "label": "Translation", "url": "Lecture_note_translation_compressed.pdf" }
     ]
   },
   {
@@ -36,8 +42,8 @@
   {
     "name": "Genetic variation",
     "files": [
-      { "label": "Lecture note Dr Ashley", "url": ""},
-      { "label": "Lecture note TAJ", "url": ""}
+      { "label": "Lecture note Dr Ashley", "url": "Lecture_note_genetic_variation_compressed.pdf"},
+      { "label": "Lecture note TAJ", "url": "Lecture_note_genetic_variation_TAJ_compressed.pdf"}
     ]
   },
   {
