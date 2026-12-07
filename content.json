@@ -20,6 +20,18 @@
     ]
   },
   {
+    "name": "DNA mutation and repair",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_DNA_mutation_and_DNA_repair_compressed.pdf"}
+    ]
+  },
+  {
+    "name": "Chromosomal abnormalities",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_chromosomal_anomali_compressed.pdf"}
+    ]
+  },
+  {
     "name": "Central dogma of molecular biology",
     "files": [
       { "label": "Replication", "url": "Lecture_note_replication_compressed.pdf" },
@@ -30,13 +42,13 @@
   {
     "name": "Cell interaction",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_cell_interaction_compressed.pdf"}
     ]
   },
   {
     "name": "Tools for molecular genetics",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_tools_for_molecular_genetics_compressed.pdf" }
     ]
   },
   {
@@ -49,14 +61,14 @@
   {
     "name": "Pedigree",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_pedigree_compressed.pdf" }
     ]
   },
   {
     "name": "Medical genetics",
     "files": [
       { "label": "Lecture note I", "url": ""},
-      { "label": "Lecture note II", "url": ""}
+      { "label": "Lecture note II", "url": "Lecture_note_medical_genetics_II_compressed.pdf"}
     ]
   }
 ],
