@@ -130,7 +130,7 @@
   {
     "name": "Introduction to physiology",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_introduction_to_physiology_compressed.pdf" }
     ]
   },
   {
@@ -143,19 +143,19 @@
   {
     "name": "Transport mechanism across cell membrane",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_transport_mechanism_across_cell_membrane_compressed.pdf"}
     ]
   },
   {
     "name": "Physiology of skin",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_skin_physiology_compressed.pdf"}
     ]
   },
   {
     "name": "Basics of bioelectricity",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_basic_of_bioelectricity_compressed.pdf"}
     ]
   },
   {
