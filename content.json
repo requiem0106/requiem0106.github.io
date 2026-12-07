@@ -26,7 +26,7 @@
     ]
   },
   {
-    "name": "Chromosomal abnormalities",
+    "name": "Chromosomal anomalies",
     "files": [
       { "label": "Lecture note", "url": "Lecture_note_chromosomal_anomali_compressed.pdf"}
     ]
@@ -136,7 +136,7 @@
   {
     "name": "Body fluid compartment and their regulation",
     "files": [
-      { "label": "Lecture note", "url": "" },
+      { "label": "Lecture note", "url": "Lecture_note_body_fluid_compartment_and_regulation_compressed.pdf" },
       { "label": "Notes", "url": "" }
     ]
   },
@@ -161,7 +161,7 @@
   {
     "name": "PBL",
     "files": [
-      { "label": "Myocardial ischemia", "url": ""}
+      { "label": "Myocardial ischemia", "url": "PBL_myocardial_ischemia_compressed.pdf"}
     ]
   }
 ],   
@@ -174,27 +174,27 @@
   {
     "name": "Techniques in biochemistry",
     "files": [
-      { "label": "Lecture note", "url": "" }
+      { "label": "Lecture note", "url": "Lecture_note_techniques_in_biochemistry_compressed.pdf" }
     ]
   },
   {
     "name": "Structure and function of macronutrients",
     "files": [
-      { "label": "Lecture note carbohydrate", "url": "" },
-      { "label": "Lecture note protein", "url": "" },
-      { "label": "Lecture note lipid", "url": "" }
+      { "label": "Lecture note carbohydrate", "url": "Lecture_note_structure_and_function_of_carbohydrate_compressed.pdf" },
+      { "label": "Lecture note protein", "url": "Lecture_note_structure_and_function_of_protein_compressed.pdf" },
+      { "label": "Lecture note lipid", "url": "Lecture_note_structure_and_function_of_lipid_compressed.pdf" }
     ]
   },
   {
     "name": "Enzyme and coenzyme",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_enzyme_and_coenzyme_compressed.pdf"}
     ]
   },
   {
     "name": "Enzyme and kinetics",
     "files": [
-      { "label": "Lecture note", "url": ""}
+      { "label": "Lecture note", "url": "Lecture_note_enzyme_and_kinetics_compressed.pdf"}
     ]
   },
   {
