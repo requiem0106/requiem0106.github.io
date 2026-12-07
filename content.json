@@ -14,7 +14,7 @@
           "title": "Medical Genetics",
           "folders": [
   {
-    "name": "Molecule of heredity",
+    "name": "Molecular heredity",
     "files": [
       { "label": "Lecture note", "url": "Lecture_note_molecule_of_hereditary_compressed.pdf"}
     ]
@@ -219,7 +219,7 @@
   {
     "name": "PBL",
     "files": [
-      { "label": "Typhoid fever", "url": "" }
+      { "label": "Typhoid fever", "url": "PBL_typhoid_fever_compressed.pdf" }
     ]
   }
 ],   
