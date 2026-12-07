@@ -8,21 +8,211 @@
   "blocks": [
     {
       "name": "Block 1",
-      "notes": [
+      "weeks": [
         {
-          "title": "SGLT1 and intestinal glucose absorption",
-          "tag": "Biochemistry",
-          "body": "SGLT1 is a sodium-glucose cotransporter on the apical membrane of small intestine enterocytes.\n- It moves 2 Na⁺ with each glucose molecule, using the sodium gradient to take up glucose against its concentration gradient.\n- The gradient is maintained by the Na⁺/K⁺ ATPase on the basolateral membrane, so this is secondary active transport.\n- Glucose then leaves the cell through GLUT2 by facilitated diffusion."
+          "label": "Week 1",
+          "title": "Medical Genetics",
+          "folders": [
+  {
+    "name": "Central dogma of molecular biology",
+    "files": [
+      { "label": "Replication", "url": "" },
+      { "label": "Transcription", "url": "" },
+      { "label": "Translation", "url": "" }
+    ]
+  },
+  {
+    "name": "Cell interaction",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Tools for molecular genetics",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "Genetic variation",
+    "files": [
+      { "label": "Lecture note Dr Ashley", "url": ""},
+      { "label": "Lecture note TAJ", "url": ""}
+    ]
+  },
+  {
+    "name": "Pedigree",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "Medical genetics",
+    "files": [
+      { "label": "Lecture note I", "url": ""},
+      { "label": "Lecture note II", "url": ""}
+    ]
+  }
+],
+          "notes": []
         },
         {
-          "title": "The cardiac cycle in four steps",
-          "tag": "Physiology",
-          "body": "- Isovolumetric contraction: all valves closed, ventricular pressure rises.\n- Ejection: the aortic and pulmonary valves open and blood leaves the ventricles.\n- Isovolumetric relaxation: valves close again and pressure falls.\n- Filling: the AV valves open and the ventricles refill, topped up by atrial contraction."
+          "label": "Week 2",
+          "title": "Embryology",
+           "folders": [
+  {
+    "name": "Anatomical position, nomenclature and organization of human body",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "Body tissues: Epithelial, skin and connective tissues",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "Body tissues: Muscular and nerve tissues",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Oogenesis, spermatogenesis, fertilisation and implantation",
+    "files": [
+      { "label": "Lecture note oogenesis and spermatogenesis", "url": ""},
+      { "label": "Lecture note fertilisation and implantation", "url": ""}
+    ]
+  }
+],   
+          "notes": []
         },
         {
-          "title": "Oral rehydration therapy",
-          "tag": "Clinical basics",
-          "body": "Oral rehydration solution works because glucose and sodium are absorbed together through SGLT1, and water follows by osmosis. This is why it stays effective in many diarrhoeal illnesses even when the gut is inflamed."
+          "label": "Week 3",
+          "title": "Physiology",
+           "folders": [
+  {
+    "name": "Introduction to physiology",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "Body fluid compartment and their regulation",
+    "files": [
+      { "label": "Lecture note", "url": "" },
+      { "label": "Notes", "url": "" }
+    ]
+  },
+  {
+    "name": "Transport mechanism across cell membrane",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Physiology of skin",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "History taking of medicine",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Basics of bioelectricity",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "PBL",
+    "files": [
+      { "label": "Myocardial ischemia", "url": ""}
+    ]
+  }
+],   
+          "notes": []
+        },
+        {
+          "label": "Week 4",
+          "title": "Biochemistry",
+           "folders": [
+  {
+    "name": "Techniques in biochemistry",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "Structure and function of macronutrients",
+    "files": [
+      { "label": "Lecture note carbohydrate", "url": "" },
+      { "label": "Lecture note protein", "url": "" },
+      { "label": "Lecture note lipid", "url": "" }
+    ]
+  },
+  {
+    "name": "Enzyme and coenzyme",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Enzyme and kinetics",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Hormones and signal transduction",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  }
+],   
+          "notes": []
+        },
+        {
+          "label": "Week 5",
+          "title": "Haematology and Medical Genetics",
+           "folders": [
+  {
+    "name": "Blood composition and function",
+    "files": [
+      { "label": "Lecture note", "url": "" }
+    ]
+  },
+  {
+    "name": "PBL",
+    "files": [
+      { "label": "Typhoid fever", "url": "" }
+    ]
+  },
+  {
+    "name": "Enzyme and coenzyme",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Enzyme and kinetics",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  },
+  {
+    "name": "Hormones and signal transduction",
+    "files": [
+      { "label": "Lecture note", "url": ""}
+    ]
+  }
+],   
+          "notes": []
         }
       ]
     },
