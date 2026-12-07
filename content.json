@@ -312,11 +312,11 @@
     },
     {
       "task": "Laboratory Report - Medical Microbiology",
-      "done": false,
+      "done": true,
       "due": "6 Dec"
     },
     {
-      "task": "EOBE B1 & 2 (27)",
+      "task": "EOBE B1 & 2 (22)",
       "done": false,
       "due": "29 Dec"
     },
@@ -332,12 +332,12 @@
     },
     {
       "task": "MPU 31102 video",
-      "done": false,
+      "done": true,
       "due": "6 Dec"
     },
     {
       "task": "MPU 31102 poster",
-      "done": false,
+      "done": true,
       "due": "6 Dec"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "task": "Formative quiz : Medical mycology",
-      "done": false,
+      "done": true,
       "due": "6 Dec"
     },
     {
@@ -362,12 +362,12 @@
     },
     {
       "task": "Pathology practical assessment: neoplasia",
-      "done": false,
+      "done": true,
       "due": "6 Dec"
     },
     {
       "task": "Pathology practical assessment",
-      "done": false,
+      "done": true,
       "due": "23 Dec"
     },
     {
