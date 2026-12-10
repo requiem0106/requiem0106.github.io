@@ -483,6 +483,28 @@
        {
           "label": "Week 6",
           "title": "Medical Parasitology & Medical Entomology",
+         "folders": [
+  {
+    "name": "Parasitology",
+    "files": [
+      { "label": "Introduction to parasitology", "url": "Lecture_note_introduction_to_parasitology_compressed.pdf" },
+      { "label": "Lecture note I & II", "url": "Lecture_note_medical_parasitology_I_II_compressed.pdf" }
+    ]
+  },
+  {
+    "name": "Entomology",
+    "files": [
+      { "label": "Lecture note", "url": "Lecture_note_medical_entomology_compressed.pdf" }
+    ]
+  },
+  {
+    "name": "Physiology of autonomic nervous system",
+    "files": [
+      { "label": "ANS", "url": "Lecture_note_physiology_of_autonomic_nervous_system_compressed.pdf" },
+      { "label": "Neurotransmitter metabolism", "url": "Lecture_note_neurotransmitter_metabolism_compressed.pdf" }
+    ]
+  }
+],
           "notes": []
         },
         {
