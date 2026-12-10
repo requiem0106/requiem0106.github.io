@@ -507,7 +507,12 @@
   ],
   "todos": [
     {
-      "task": "QUIZ: Acute inflammation, chronic inflammation and repair healing.",
+      "task": "",
+      "done": false,
+      "due": "22 Dec"
+    },
+    {
+      "task": "QUIZ: Acute inflammation, chronic inflammation and repair healing",
       "done": false,
       "due": "22 Dec"
     },
@@ -558,7 +563,7 @@
     },
     {
       "task": "MPU 3382 Project: Group report and video submission",
-      "done": false,
+      "done": true,
       "due": "11 Dec"
     },
     {
